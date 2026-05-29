@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Make a Referral - BIAW Support Services</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary": "#ffffff",
+                      "secondary-fixed": "#a8edff",
+                      "on-secondary-container": "#176c7c",
+                      "on-primary-fixed": "#002113",
+                      "success-green": "#287D4D",
+                      "surface-container-highest": "#e4e2dd",
+                      "on-error": "#ffffff",
+                      "text-muted": "#54514E",
+                      "inverse-primary": "#8ad6ae",
+                      "on-tertiary": "#ffffff",
+                      "background": "#fbf9f4",
+                      "secondary": "#0e6877",
+                      "on-surface": "#1b1c19",
+                      "primary-fixed-dim": "#8ad6ae",
+                      "on-secondary-fixed": "#001f25",
+                      "secondary-container": "#a2ebfd",
+                      "tertiary-fixed-dim": "#ffb77f",
+                      "tertiary": "#6e3900",
+                      "surface": "#fbf9f4",
+                      "surface-dim": "#dbdad5",
+                      "on-primary-container": "#9ce9bf",
+                      "outline": "#6f7a72",
+                      "surface-container-low": "#f5f3ee",
+                      "surface-variant": "#e4e2dd",
+                      "surface-bright": "#fbf9f4",
+                      "primary-fixed": "#a6f3c9",
+                      "secondary-fixed-dim": "#89d1e3",
+                      "on-secondary-fixed-variant": "#004e5b",
+                      "on-primary": "#ffffff",
+                      "on-primary-fixed-variant": "#005235",
+                      "on-tertiary-fixed": "#2f1500",
+                      "border-soft": "#E5E1D9",
+                      "primary": "#005235",
+                      "primary-container": "#1b6b4a",
+                      "error-container": "#ffdad6",
+                      "on-surface-variant": "#3f4943",
+                      "tertiary-fixed": "#ffdcc3",
+                      "inverse-surface": "#30312e",
+                      "on-background": "#1b1c19",
+                      "text-main": "#2D2926",
+                      "outline-variant": "#bfc9c0",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-high": "#eae8e3",
+                      "on-tertiary-fixed-variant": "#6f3900",
+                      "surface-warm": "#FAF9F6",
+                      "on-error-container": "#93000a",
+                      "surface-tint": "#1b6b4a",
+                      "error": "#ba1a1a",
+                      "tertiary-container": "#8c4f16",
+                      "on-tertiary-container": "#ffcfac",
+                      "surface-container": "#f0eee9",
+                      "inverse-on-surface": "#f2f1ec"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max": "1280px",
+                      "stack-lg": "32px",
+                      "gutter": "24px",
+                      "stack-md": "16px",
+                      "margin-desktop": "48px",
+                      "stack-sm": "8px",
+                      "section-padding": "80px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-xl": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "button": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-xl": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "button": [
+                              "16px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: #fbf9f4; /* surface */
+            color: #1b1c19; /* on-surface */
+        }
+        .soft-shadow {
+            box-shadow: 0 10px 30px rgba(27, 107, 74, 0.08); /* Primary Green hint */
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col font-body-md text-body-md">
+<!-- TopNavBar (Shared Component) -->
+<header class="bg-surface/95 dark:bg-surface-dim/95 backdrop-blur-md sticky top-0 z-50 w-full flex items-center justify-between px-margin-mobile md:px-margin-desktop py-stack-md max-w-container-max mx-auto shadow-sm dark:shadow-none bg-surface-container-low dark:bg-surface-container">
+<a class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed flex items-center gap-2" href="index.html">
+<span class="material-symbols-outlined" data-weight="fill" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+            BIAW Support Services
+        </a>
+<nav class="hidden md:flex gap-gutter items-center">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md hover:bg-primary/5 dark:hover:bg-primary-fixed/10 transition-all duration-200 px-3 py-2 rounded-lg" href="index.html">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md hover:bg-primary/5 dark:hover:bg-primary-fixed/10 transition-all duration-200 px-3 py-2 rounded-lg" href="about.html">About Us</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md hover:bg-primary/5 dark:hover:bg-primary-fixed/10 transition-all duration-200 px-3 py-2 rounded-lg" href="services.html">Services</a>
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary dark:border-primary-fixed pb-1 font-label-md text-label-md px-3 py-2" href="referral.html">Referral</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md hover:bg-primary/5 dark:hover:bg-primary-fixed/10 transition-all duration-200 px-3 py-2 rounded-lg" href="contact.html">Contact</a>
+</nav>
+<div class="flex items-center gap-stack-md">
+<span class="hidden lg:flex items-center gap-2 font-label-md text-label-md text-secondary">
+<span class="material-symbols-outlined text-xl">phone</span>
+                020 3869 7178
+            </span>
+<a class="bg-primary-container text-on-primary font-button text-button px-[32px] py-[16px] rounded-[16px] hover:bg-primary transition-colors soft-shadow scale-[0.98] transition-transform duration-150 hidden md:inline-block" href="referral.html">Make a Referral</a>
+<!-- Mobile Menu Button -->
+<button class="md:hidden text-primary p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-padding">
+<div class="max-w-3xl mx-auto">
+<!-- Header Section -->
+<div class="text-center mb-stack-lg">
+<h1 class="font-headline-xl text-headline-xl text-primary mb-stack-sm md:hidden">Make a Referral</h1>
+<h1 class="font-headline-xl text-headline-xl text-primary mb-stack-sm hidden md:block">Make a Referral</h1>
+<p class="font-body-lg text-body-lg text-text-muted">
+                    We are here to help. Please provide details below to initiate support. We aim to respond within <span class="font-semibold text-primary">24 hours</span>.
+                </p>
+</div>
+<!-- Referral Form -->
+<div class="bg-surface-container-lowest rounded-[16px] p-margin-mobile md:p-margin-desktop border border-border-soft soft-shadow relative overflow-hidden">
+<!-- Decorative element -->
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-fixed/20 rounded-bl-full -z-10"></div>
+<form action="#" class="space-y-gutter relative z-10" method="POST">
+<!-- Referrer Details -->
+<div>
+<h2 class="font-headline-md text-headline-md text-secondary mb-stack-md flex items-center gap-2 border-b border-border-soft pb-2">
+<span class="material-symbols-outlined text-secondary">person</span>
+                            Your Details
+                        </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+<div>
+<label class="block font-label-md text-label-md text-text-muted mb-1" for="referrer_name">Full Name</label>
+<input class="w-full bg-surface-container-low border border-border-soft rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none" id="referrer_name" name="referrer_name" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-text-muted mb-1" for="organisation">Organisation (Optional)</label>
+<input class="w-full bg-surface-container-low border border-border-soft rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none" id="organisation" name="organisation" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-text-muted mb-1" for="email">Email Address</label>
+<input class="w-full bg-surface-container-low border border-border-soft rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none" id="email" name="email" required="" type="email"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-text-muted mb-1" for="phone">Phone Number</label>
+<input class="w-full bg-surface-container-low border border-border-soft rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none" id="phone" name="phone" required="" type="tel"/>
+</div>
+</div>
+</div>
+<!-- Client Details & Needs -->
+<div class="pt-stack-md">
+<h2 class="font-headline-md text-headline-md text-secondary mb-stack-md flex items-center gap-2 border-b border-border-soft pb-2">
+<span class="material-symbols-outlined text-secondary">support_agent</span>
+                            Support Details
+                        </h2>
+<div class="mb-stack-md">
+<label class="block font-label-md text-label-md text-text-muted mb-1" for="client_age">Client Age Range</label>
+<select class="w-full md:w-1/2 bg-surface-container-low border border-border-soft rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none appearance-none" id="client_age" name="client_age" required="">
+<option disabled="" selected="" value="">Select age range</option>
+<option value="under18">Under 18</option>
+<option value="18-25">18 - 25</option>
+<option value="26-40">26 - 40</option>
+<option value="41-60">41 - 60</option>
+<option value="over60">60+</option>
+</select>
+</div>
+<div class="mb-stack-md">
+<label class="block font-label-md text-label-md text-text-muted mb-2">Primary Support Needs</label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<label class="flex items-center gap-3 p-3 bg-surface-container-low border border-border-soft rounded-lg cursor-pointer hover:bg-surface-container transition-colors">
+<input class="w-5 h-5 text-primary rounded border-border-soft focus:ring-primary" name="needs" type="checkbox" value="housing"/>
+<span class="font-body-md text-body-md">Housing &amp; Accommodation</span>
+</label>
+<label class="flex items-center gap-3 p-3 bg-surface-container-low border border-border-soft rounded-lg cursor-pointer hover:bg-surface-container transition-colors">
+<input class="w-5 h-5 text-primary rounded border-border-soft focus:ring-primary" name="needs" type="checkbox" value="mental_health"/>
+<span class="font-body-md text-body-md">Mental Health Support</span>
+</label>
+<label class="flex items-center gap-3 p-3 bg-surface-container-low border border-border-soft rounded-lg cursor-pointer hover:bg-surface-container transition-colors">
+<input class="w-5 h-5 text-primary rounded border-border-soft focus:ring-primary" name="needs" type="checkbox" value="financial"/>
+<span class="font-body-md text-body-md">Financial Advice</span>
+</label>
+<label class="flex items-center gap-3 p-3 bg-surface-container-low border border-border-soft rounded-lg cursor-pointer hover:bg-surface-container transition-colors">
+<input class="w-5 h-5 text-primary rounded border-border-soft focus:ring-primary" name="needs" type="checkbox" value="legal"/>
+<span class="font-body-md text-body-md">Legal Guidance</span>
+</label>
+</div>
+</div>
+<div class="mb-stack-md">
+<label class="block font-label-md text-label-md text-text-muted mb-1" for="urgency">Urgency Level</label>
+<select class="w-full md:w-1/2 bg-surface-container-low border border-border-soft rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none appearance-none" id="urgency" name="urgency" required="">
+<option disabled="" selected="" value="">Select urgency</option>
+<option value="low">Standard (Routine Support)</option>
+<option value="medium">Medium (Support needed soon)</option>
+<option value="high">High (Immediate intervention required)</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-text-muted mb-1" for="notes">Additional Notes</label>
+<textarea class="w-full bg-surface-container-low border border-border-soft rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none resize-none" id="notes" name="notes" placeholder="Briefly describe the situation..." rows="4"></textarea>
+</div>
+</div>
+<!-- Submit -->
+<div class="pt-stack-sm flex flex-col sm:flex-row items-center gap-stack-md">
+<button class="w-full sm:w-auto bg-primary-container text-on-primary font-button text-button px-[32px] py-[16px] rounded-[16px] hover:bg-primary transition-colors soft-shadow flex items-center justify-center gap-2" type="submit">
+                            Submit Referral
+                            <span class="material-symbols-outlined text-sm">send</span>
+</button>
+<span class="text-sm text-text-muted flex items-center gap-1">
+<span class="material-symbols-outlined text-success-green text-sm">lock</span>
+                            Secure &amp; Confidential
+                        </span>
+</div>
+</form>
+</div>
+</div>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container-high dark:bg-surface-container-highest border-t border-border-soft dark:border-outline-variant w-full py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-stack-lg mt-auto">
+<div class="flex flex-col gap-stack-sm">
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">BIAW</span>
+<p class="font-body-md text-body-md text-text-muted dark:text-on-surface-variant max-w-xs">BIAW is committed to regulatory compliance and compassionate care.</p>
+</div>
+<div class="flex flex-col gap-stack-sm">
+<h3 class="font-label-md text-label-md font-bold text-on-surface dark:text-on-surface-variant">Quick Links</h3>
+<nav class="flex flex-col gap-2">
+<a class="font-body-md text-body-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all focus:outline-none focus:ring-2 focus:ring-primary dark:focus:ring-primary-fixed rounded" href="index.html">Home</a>
+<a class="font-body-md text-body-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all focus:outline-none focus:ring-2 focus:ring-primary dark:focus:ring-primary-fixed rounded" href="about.html">About Us</a>
+<a class="font-body-md text-body-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all focus:outline-none focus:ring-2 focus:ring-primary dark:focus:ring-primary-fixed rounded" href="services.html">Services</a>
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed font-semibold hover:underline transition-all focus:outline-none focus:ring-2 focus:ring-primary dark:focus:ring-primary-fixed rounded" href="referral.html">Referral</a>
+<a class="font-body-md text-body-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all focus:outline-none focus:ring-2 focus:ring-primary dark:focus:ring-primary-fixed rounded" href="contact.html">Contact</a>
+<a class="font-body-md text-body-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all focus:outline-none focus:ring-2 focus:ring-primary dark:focus:ring-primary-fixed rounded" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all focus:outline-none focus:ring-2 focus:ring-primary dark:focus:ring-primary-fixed rounded" href="#">Terms of Service</a>
+</nav>
+</div>
+<div class="flex flex-col gap-stack-sm">
+<h3 class="font-label-md text-label-md font-bold text-on-surface dark:text-on-surface-variant">Contact</h3>
+<p class="font-body-md text-body-md text-text-muted dark:text-on-surface-variant flex flex-col gap-1">
+<span>Email: admin@biawltd.co.uk</span>
+<span>Phone: 020 3869 7178</span>
+<span class="mt-2 text-sm">© 2024 BIAW Support Services. All rights reserved. Registered Office: 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ.</span>
+</p>
+</div>
+</footer>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('button').forEach(function(btn) {
+      var t = btn.textContent.trim();
+      if (t.startsWith('Make a Referral')) {
+        btn.style.cursor = 'pointer';
+        btn.addEventListener('click', function() { window.location.href = 'referral.html'; });
+      } else if (t.startsWith('Learn About Our Services')) {
+        btn.style.cursor = 'pointer';
+        btn.addEventListener('click', function() { window.location.href = 'services.html'; });
+      } else if (t.startsWith('Request an Assessment')) {
+        btn.style.cursor = 'pointer';
+        btn.addEventListener('click', function() { window.location.href = 'referral.html'; });
+      }
+    });
+  });
+</script>
+</body></html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BIAW Support Services | Transforming Lives</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary": "#ffffff",
+                      "secondary-fixed": "#a8edff",
+                      "on-secondary-container": "#176c7c",
+                      "on-primary-fixed": "#002113",
+                      "success-green": "#287D4D",
+                      "surface-container-highest": "#e4e2dd",
+                      "on-error": "#ffffff",
+                      "text-muted": "#54514E",
+                      "inverse-primary": "#8ad6ae",
+                      "on-tertiary": "#ffffff",
+                      "background": "#fbf9f4",
+                      "secondary": "#0e6877",
+                      "on-surface": "#1b1c19",
+                      "primary-fixed-dim": "#8ad6ae",
+                      "on-secondary-fixed": "#001f25",
+                      "secondary-container": "#a2ebfd",
+                      "tertiary-fixed-dim": "#ffb77f",
+                      "tertiary": "#6e3900",
+                      "surface": "#fbf9f4",
+                      "surface-dim": "#dbdad5",
+                      "on-primary-container": "#9ce9bf",
+                      "outline": "#6f7a72",
+                      "surface-container-low": "#f5f3ee",
+                      "surface-variant": "#e4e2dd",
+                      "surface-bright": "#fbf9f4",
+                      "primary-fixed": "#a6f3c9",
+                      "secondary-fixed-dim": "#89d1e3",
+                      "on-secondary-fixed-variant": "#004e5b",
+                      "on-primary": "#ffffff",
+                      "on-primary-fixed-variant": "#005235",
+                      "on-tertiary-fixed": "#2f1500",
+                      "border-soft": "#E5E1D9",
+                      "primary": "#005235",
+                      "primary-container": "#1b6b4a",
+                      "error-container": "#ffdad6",
+                      "on-surface-variant": "#3f4943",
+                      "tertiary-fixed": "#ffdcc3",
+                      "inverse-surface": "#30312e",
+                      "on-background": "#1b1c19",
+                      "text-main": "#2D2926",
+                      "outline-variant": "#bfc9c0",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-high": "#eae8e3",
+                      "on-tertiary-fixed-variant": "#6f3900",
+                      "surface-warm": "#FAF9F6",
+                      "on-error-container": "#93000a",
+                      "surface-tint": "#1b6b4a",
+                      "error": "#ba1a1a",
+                      "tertiary-container": "#8c4f16",
+                      "on-tertiary-container": "#ffcfac",
+                      "surface-container": "#f0eee9",
+                      "inverse-on-surface": "#f2f1ec"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max": "1280px",
+                      "stack-lg": "32px",
+                      "gutter": "24px",
+                      "stack-md": "16px",
+                      "margin-desktop": "48px",
+                      "stack-sm": "8px",
+                      "section-padding": "80px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": ["Plus Jakarta Sans"],
+                      "body-md": ["Inter"],
+                      "headline-xl": ["Plus Jakarta Sans"],
+                      "headline-md": ["Plus Jakarta Sans"],
+                      "headline-lg": ["Plus Jakarta Sans"],
+                      "body-lg": ["Inter"],
+                      "label-md": ["Inter"],
+                      "button": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "button": ["16px", {"lineHeight": "20px", "fontWeight": "600"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .soft-shadow {
+            box-shadow: 0 10px 30px rgba(27, 107, 74, 0.05);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="bg-surface/95 dark:bg-surface-dim/95 backdrop-blur-md sticky top-0 z-50 w-full flex items-center justify-between px-margin-mobile md:px-margin-desktop py-stack-md max-w-container-max mx-auto shadow-sm dark:shadow-none border-b border-surface-container-low dark:border-surface-container">
+<div class="flex items-center gap-4">
+<img alt="BIAW Support Services Logo" class="h-10 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uiSNmddD4bnYL_eNGVBKkQPSHvCGk6MAbFJg5bzANT_eeo6aLlsNm-YpaKyQsMNCh1NxT5T2NbDemsCE9GZPTCPJ_VW1kY2BjkN2tgeORTQyurrrxYelga_pRBG9nD-hcyGDCp4sz7iU07nyg6kMl1yfKxVT695oNmhwAYvSp8u27DY6jrcDRyVRk14HN1kiXPp8gFz1rVPqciqWnlZ7bouOnSEy7T0rxJw5kMD3D9kmIeclDLgyFqiCA"/>
+</div>
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary dark:border-primary-fixed pb-1 font-label-md text-label-md hover:bg-primary/5 dark:hover:bg-primary-fixed/10 transition-all duration-200" href="index.html">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md hover:bg-primary/5 dark:hover:bg-primary-fixed/10 transition-all duration-200" href="about.html">About Us</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md hover:bg-primary/5 dark:hover:bg-primary-fixed/10 transition-all duration-200" href="services.html">Services</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md hover:bg-primary/5 dark:hover:bg-primary-fixed/10 transition-all duration-200" href="referral.html">Referral</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md hover:bg-primary/5 dark:hover:bg-primary-fixed/10 transition-all duration-200" href="contact.html">Contact</a>
+</nav>
+<div class="hidden md:flex items-center gap-4">
+<span class="font-label-md text-label-md text-primary font-bold">020 3869 7178</span>
+<button class="bg-primary-container text-on-primary rounded-xl px-6 py-3 font-button text-button hover:bg-primary transition-colors soft-shadow scale-[0.98] transition-transform duration-150">Make a Referral</button>
+</div>
+<button class="md:hidden text-primary p-2">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative w-full min-h-[85vh] flex items-center justify-center overflow-hidden bg-surface-container-low pt-20 pb-32">
+<!-- Decorative background elements -->
+<div class="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] rounded-full bg-primary-fixed/20 blur-3xl opacity-50"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] rounded-full bg-secondary-fixed/20 blur-3xl opacity-50"></div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center">
+<div class="flex flex-col gap-stack-lg max-w-2xl">
+<span class="inline-flex items-center gap-2 bg-surface rounded-full px-4 py-2 text-primary font-label-md text-label-md border border-border-soft w-fit soft-shadow">
+<span class="material-symbols-outlined" data-weight="fill">verified</span>
+                        CQC Registered Provider
+                    </span>
+<h1 class="font-headline-xl text-headline-xl text-primary mb-2">
+                        Transforming Lives Through Person-Centred Care
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Dedicated supported living and care for young adults in London. We provide compassionate, tailored support to help individuals build independence and thrive in their communities.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 mt-4">
+<button class="bg-primary-container text-on-primary rounded-xl px-8 py-4 font-button text-button hover:bg-primary transition-colors soft-shadow w-full sm:w-auto text-center flex justify-center items-center gap-2">
+                            Make a Referral
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="bg-surface text-secondary border border-border-soft rounded-xl px-8 py-4 font-button text-button hover:bg-surface-container-low transition-colors w-full sm:w-auto text-center">
+                            Learn About Our Services
+                        </button>
+</div>
+</div>
+<div class="relative hidden lg:block h-[600px] w-full rounded-2xl overflow-hidden soft-shadow">
+<img alt="A professional and heartwarming photo of a young adult with a learning disability interacting with a compassionate care worker in a bright, modern, and comfortable supported living environment in London." class="absolute inset-0 w-full h-full object-cover rounded-2xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGUM0bbhCu9JQQJJn7KoOjrWfPH-tDXpNFIxePCLq9UPz3Jy4fOFhOtdEYslu2t5EeexNMokeW7YbSA5rAPWqvviHDy2baRr9CHU-mHIaeJR__hQW5gXTIGswU8vMtvAY4vd1YwSgfIqu-Sb-olmxEXAx5in6iMVOfwOaWvMLGL9uVU_t7vrfjNvUiH8rDDienSLjGj1WHHIOOfMmzsmGiOBNJ20Kta4EU5ce2liT4EPVEDVductsOT-kcsJDxtcYUPHaB0-aB6so"/>
+<!-- Glassmorphism overlay card -->
+<div class="absolute bottom-8 left-8 right-8 glass-card rounded-xl p-6 flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary flex-shrink-0">
+<span class="material-symbols-outlined" data-weight="fill">favorite</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md font-bold text-on-surface">Compassionate Care</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Empowering individuals to lead fulfilling lives with dignity and respect.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Strip -->
+<section class="border-y border-border-soft bg-surface py-8">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-wrap justify-center md:justify-between items-center gap-8">
+<div class="flex items-center gap-3 text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary" data-weight="fill">health_and_safety</span>
+                    CQC Registered
+                </div>
+<div class="flex items-center gap-3 text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary" data-weight="fill">support_agent</span>
+                    24/7 Support
+                </div>
+<div class="flex items-center gap-3 text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary" data-weight="fill">verified_user</span>
+                    DBS-Checked Staff
+                </div>
+<div class="flex items-center gap-3 text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary" data-weight="fill">psychology</span>
+                    Person-Centred Approach
+                </div>
+</div>
+</section>
+<!-- Who We Support -->
+<section class="py-section-padding bg-surface">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Who We Support</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">We provide specialized, empathetic care for individuals facing various challenges, ensuring a safe and nurturing environment for growth.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-border-soft soft-shadow hover:-translate-y-1 transition-transform duration-300">
+<div class="w-14 h-14 rounded-full overflow-hidden mb-6 soft-shadow border-2 border-primary/20"><img alt="Learning Disabilities Support" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcm9HGXU5diABnUTjvDTJDxywxQ4u_s3OJXCAR0akseBLLsgonZuFDEr0bazF_sps_ahenew9tt12QTvjlN5HuZ7fGDWKLjrhzDjM5zlL4GmefVf3-b4HdmDXJPF1Y3kq-hELeVViJzs7yQEQTlM4xhQL7nnyd25-O4xX4Htyxvc4zmB7OiI9THiQJ7MGoTK8ccWSmlRkJQ3EKjqPzt2PNQYYXl0ewvdTP3bFlFDFXfrE3cr3-89zVLKS9Wtw1NgnkxbCEM12usuQ"/></div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 text-xl">Learning Disabilities</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Tailored support to help individuals navigate daily life, develop skills, and build independence at their own pace.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-border-soft soft-shadow hover:-translate-y-1 transition-transform duration-300">
+<div class="w-14 h-14 rounded-full overflow-hidden mb-6 soft-shadow border-2 border-primary/20"><img alt="Mental Health Support" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSnfezA5ATpODSRR45UXA8nJWJRn0jrkjQc6FsmUSpk_asfvJtKfmNK7lpGgXp08YbezcKxl0P_AH3t7_-_btmEfh6C4MJUC386ih5wHH3WWyppxnMZ8n9L4FnezGY1ftz73GbnihdPYGhtJfVWt1N1C6yqN60xmwlTeycvFCMbdb4cTJgOzFqfMi33VGJpUlDzGhF9sMyKkDpJ2F94sZmNieyA2D6pDHYgprApkePVfXEjfOluJ34Ejt0lAnfp2DwA4gAjuuE-_Q"/></div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 text-xl">Mental Health</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Compassionate care focusing on emotional well-being, coping strategies, and sustained mental health recovery.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-border-soft soft-shadow hover:-translate-y-1 transition-transform duration-300">
+<div class="w-14 h-14 rounded-full overflow-hidden mb-6 soft-shadow border-2 border-primary/20"><img alt="Challenging Behaviours Support" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcm9HGXU5diABnUTjvDTJDxywxQ4u_s3OJXCAR0akseBLLsgonZuFDEr0bazF_sps_ahenew9tt12QTvjlN5HuZ7fGDWKLjrhzDjM5zlL4GmefVf3-b4HdmDXJPF1Y3kq-hELeVViJzs7yQEQTlM4xhQL7nnyd25-O4xX4Htyxvc4zmB7OiI9THiQJ7MGoTK8ccWSmlRkJQ3EKjqPzt2PNQYYXl0ewvdTP3bFlFDFXfrE3cr3-89zVLKS9Wtw1NgnkxbCEM12usuQ" style="object-position: right"/></div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 text-xl">Challenging Behaviours</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Expert staff trained in de-escalation and positive behavior support to create safe, stable environments.</p>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-border-soft soft-shadow hover:-translate-y-1 transition-transform duration-300">
+<div class="w-14 h-14 rounded-full overflow-hidden mb-6 soft-shadow border-2 border-primary/20"><img alt="Survivors of Violence Support" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcm9HGXU5diABnUTjvDTJDxywxQ4u_s3OJXCAR0akseBLLsgonZuFDEr0bazF_sps_ahenew9tt12QTvjlN5HuZ7fGDWKLjrhzDjM5zlL4GmefVf3-b4HdmDXJPF1Y3kq-hELeVViJzs7yQEQTlM4xhQL7nnyd25-O4xX4Htyxvc4zmB7OiI9THiQJ7MGoTK8ccWSmlRkJQ3EKjqPzt2PNQYYXl0ewvdTP3bFlFDFXfrE3cr3-89zVLKS9Wtw1NgnkxbCEM12usuQ" style="object-position: bottom"/></div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 text-xl">Survivors of Violence</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Trauma-informed care providing a secure sanctuary for healing, recovery, and rebuilding a fulfilling life.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-high dark:bg-surface-container-highest w-full py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-stack-lg border-t border-border-soft dark:border-outline-variant flat no shadows">
+<div class="flex flex-col gap-4">
+<img alt="BIAW Support Services Logo" class="h-8 object-contain self-start" src="https://lh3.googleusercontent.com/aida/ADBb0uiSNmddD4bnYL_eNGVBKkQPSHvCGk6MAbFJg5bzANT_eeo6aLlsNm-YpaKyQsMNCh1NxT5T2NbDemsCE9GZPTCPJ_VW1kY2BjkN2tgeORTQyurrrxYelga_pRBG9nD-hcyGDCp4sz7iU07nyg6kMl1yfKxVT695oNmhwAYvSp8u27DY6jrcDRyVRk14HN1kiXPp8gFz1rVPqciqWnlZ7bouOnSEy7T0rxJw5kMD3D9kmIeclDLgyFqiCA"/>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant mt-4">
+                © 2024 BIAW Support Services. All rights reserved. Registered Office: 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ. Admin: admin@biawltd.co.uk | Phone: 020 3869 7178. BIAW is committed to regulatory compliance and compassionate care.
+            </p>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-label-md font-bold text-primary dark:text-primary-fixed mb-2">Quick Links</h4>
+<a class="font-label-md text-label-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all outline-none ring-2 ring-transparent focus:ring-primary dark:focus:ring-primary-fixed" href="index.html">Home</a>
+<a class="font-label-md text-label-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all outline-none ring-2 ring-transparent focus:ring-primary dark:focus:ring-primary-fixed" href="about.html">About Us</a>
+<a class="font-label-md text-label-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all outline-none ring-2 ring-transparent focus:ring-primary dark:focus:ring-primary-fixed" href="services.html">Services</a>
+<a class="font-label-md text-label-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all outline-none ring-2 ring-transparent focus:ring-primary dark:focus:ring-primary-fixed" href="referral.html">Referral</a>
+<a class="font-label-md text-label-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all outline-none ring-2 ring-transparent focus:ring-primary dark:focus:ring-primary-fixed" href="contact.html">Contact</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-label-md font-bold text-primary dark:text-primary-fixed mb-2">Legal</h4>
+<a class="font-label-md text-label-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all outline-none ring-2 ring-transparent focus:ring-primary dark:focus:ring-primary-fixed" href="#">Privacy Policy</a>
+<a class="font-label-md text-label-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed hover:underline transition-all outline-none ring-2 ring-transparent focus:ring-primary dark:focus:ring-primary-fixed" href="#">Terms of Service</a>
+</div>
+</footer>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('button').forEach(function(btn) {
+      var t = btn.textContent.trim();
+      if (t.startsWith('Make a Referral')) {
+        btn.style.cursor = 'pointer';
+        btn.addEventListener('click', function() { window.location.href = 'referral.html'; });
+      } else if (t.startsWith('Learn About Our Services')) {
+        btn.style.cursor = 'pointer';
+        btn.addEventListener('click', function() { window.location.href = 'services.html'; });
+      } else if (t.startsWith('Request an Assessment')) {
+        btn.style.cursor = 'pointer';
+        btn.addEventListener('click', function() { window.location.href = 'referral.html'; });
+      }
+    });
+  });
+</script>
+</body></html>

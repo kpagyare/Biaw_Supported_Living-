@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us - BIAW Support Services</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#a8edff",
+                        "on-secondary-container": "#176c7c",
+                        "on-primary-fixed": "#002113",
+                        "success-green": "#287D4D",
+                        "surface-container-highest": "#e4e2dd",
+                        "on-error": "#ffffff",
+                        "text-muted": "#54514E",
+                        "inverse-primary": "#8ad6ae",
+                        "on-tertiary": "#ffffff",
+                        "background": "#fbf9f4",
+                        "secondary": "#0e6877",
+                        "on-surface": "#1b1c19",
+                        "primary-fixed-dim": "#8ad6ae",
+                        "on-secondary-fixed": "#001f25",
+                        "secondary-container": "#a2ebfd",
+                        "tertiary-fixed-dim": "#ffb77f",
+                        "tertiary": "#6e3900",
+                        "surface": "#fbf9f4",
+                        "surface-dim": "#dbdad5",
+                        "on-primary-container": "#9ce9bf",
+                        "outline": "#6f7a72",
+                        "surface-container-low": "#f5f3ee",
+                        "surface-variant": "#e4e2dd",
+                        "surface-bright": "#fbf9f4",
+                        "primary-fixed": "#a6f3c9",
+                        "secondary-fixed-dim": "#89d1e3",
+                        "on-secondary-fixed-variant": "#004e5b",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed-variant": "#005235",
+                        "on-tertiary-fixed": "#2f1500",
+                        "border-soft": "#E5E1D9",
+                        "primary": "#005235",
+                        "primary-container": "#1b6b4a",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#3f4943",
+                        "tertiary-fixed": "#ffdcc3",
+                        "inverse-surface": "#30312e",
+                        "on-background": "#1b1c19",
+                        "text-main": "#2D2926",
+                        "outline-variant": "#bfc9c0",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#eae8e3",
+                        "on-tertiary-fixed-variant": "#6f3900",
+                        "surface-warm": "#FAF9F6",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#1b6b4a",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#8c4f16",
+                        "on-tertiary-container": "#ffcfac",
+                        "surface-container": "#f0eee9",
+                        "inverse-on-surface": "#f2f1ec"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "stack-lg": "32px",
+                        "gutter": "24px",
+                        "stack-md": "16px",
+                        "margin-desktop": "48px",
+                        "stack-sm": "8px",
+                        "section-padding": "80px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "body-md": ["Inter"],
+                        "headline-xl": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "button": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "button": ["16px", { "lineHeight": "20px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-surface/95 dark:bg-surface-dim/95 backdrop-blur-md docked full-width top-0 bg-surface-container-low dark:bg-surface-container shadow-sm shadow-sm dark:shadow-none sticky top-0 z-50 w-full flex items-center justify-between px-margin-mobile md:px-margin-desktop py-stack-md max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">
+            BIAW Support Services
+        </div>
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:bg-primary/5 dark:hover:bg-primary-fixed/10 transition-all duration-200 px-3 py-2 rounded-lg" href="index.html">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:bg-primary/5 dark:hover:bg-primary-fixed/10 transition-all duration-200 px-3 py-2 rounded-lg" href="about.html">About Us</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:bg-primary/5 dark:hover:bg-primary-fixed/10 transition-all duration-200 px-3 py-2 rounded-lg" href="services.html">Services</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:bg-primary/5 dark:hover:bg-primary-fixed/10 transition-all duration-200 px-3 py-2 rounded-lg" href="referral.html">Referral</a>
+<a class="font-label-md text-label-md text-primary dark:text-primary-fixed font-bold border-b-2 border-primary dark:border-primary-fixed pb-1 scale-[0.98] transition-transform duration-150 px-3 py-2" href="contact.html">Contact</a>
+</nav>
+<div class="flex items-center gap-stack-md">
+<a class="hidden lg:flex items-center gap-2 text-primary font-label-md text-label-md hover:bg-primary/5 px-3 py-2 rounded-lg transition-colors" href="tel:02038697178">
+<span class="material-symbols-outlined" data-icon="phone" data-weight="fill">phone</span>
+                020 3869 7178
+            </a>
+<a class="bg-primary-container text-on-primary rounded-[16px] px-[32px] py-[16px] font-button text-button hover:bg-primary transition-colors shadow-[0_10px_30px_rgba(27,107,74,0.08)]" href="#">
+                Make a Referral
+            </a>
+</div>
+</header>
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-padding space-y-section-padding">
+<!-- Hero Section -->
+<section class="text-center max-w-3xl mx-auto space-y-stack-md">
+<h1 class="font-headline-xl text-headline-xl text-primary md:font-headline-xl md:text-headline-xl font-headline-lg-mobile text-headline-lg-mobile">Get in Touch</h1>
+<p class="font-body-lg text-body-lg text-text-muted">
+                Whether you're looking for support, want to make a referral, or simply have a question, our compassionate team is here to help. Reach out to us today.
+            </p>
+</section>
+<!-- Bento Grid: Contact Info & Form -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Contact Details Cards -->
+<div class="lg:col-span-5 space-y-gutter flex flex-col">
+<!-- Phone Card -->
+<div class="bg-surface-container-lowest border border-border-soft rounded-xl p-stack-lg shadow-sm hover:-translate-y-1 transition-transform duration-300 flex-grow">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-stack-md text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="call" data-weight="fill">call</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-main mb-stack-sm">Call Us</h3>
+<p class="font-body-md text-body-md text-text-muted mb-stack-md">Our team is available to assist you with urgent inquiries.</p>
+<a class="font-headline-md text-headline-md text-primary hover:underline" href="tel:02038697178">020 3869 7178</a>
+</div>
+<!-- Email Card -->
+<div class="bg-surface-container-lowest border border-border-soft rounded-xl p-stack-lg shadow-sm hover:-translate-y-1 transition-transform duration-300 flex-grow">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-stack-md text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="mail" data-weight="fill">mail</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-main mb-stack-sm">Email Us</h3>
+<p class="font-body-md text-body-md text-text-muted mb-stack-md">For general inquiries, detailed requests, or administrative matters.</p>
+<a class="font-body-lg text-body-lg text-primary font-semibold hover:underline break-all" href="mailto:admin@biawltd.co.uk">admin@biawltd.co.uk</a>
+</div>
+<!-- Address Card -->
+<div class="bg-surface-container-lowest border border-border-soft rounded-xl p-stack-lg shadow-sm hover:-translate-y-1 transition-transform duration-300 flex-grow">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-stack-md text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="location_on" data-weight="fill">location_on</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-main mb-stack-sm">Visit Us</h3>
+<p class="font-body-md text-body-md text-text-muted mb-stack-md">Registered Office</p>
+<address class="font-body-lg text-body-lg text-text-main not-italic">
+                        71–75 Shelton Street,<br/>
+                        Covent Garden,<br/>
+                        London, WC2H 9JQ
+                    </address>
+</div>
+</div>
+<!-- Enquiry Form -->
+<div class="lg:col-span-7 bg-surface-container-lowest border border-border-soft rounded-xl p-margin-mobile md:p-margin-desktop shadow-sm relative overflow-hidden">
+<!-- Decorative background blob -->
+<div class="absolute -top-32 -right-32 w-96 h-96 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-stack-sm relative z-10">Send an Enquiry</h2>
+<p class="font-body-md text-body-md text-text-muted mb-stack-lg relative z-10">Fill out the form below and we will get back to you as soon as possible.</p>
+<form action="#" class="space-y-stack-md relative z-10" method="POST">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-text-main block" for="firstName">First Name</label>
+<input class="w-full bg-surface-warm border border-outline-variant rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-colors font-body-md text-body-md placeholder-text-muted/60" id="firstName" name="firstName" placeholder="Jane" required="" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-text-main block" for="lastName">Last Name</label>
+<input class="w-full bg-surface-warm border border-outline-variant rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-colors font-body-md text-body-md placeholder-text-muted/60" id="lastName" name="lastName" placeholder="Doe" required="" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-text-main block" for="email">Email Address</label>
+<input class="w-full bg-surface-warm border border-outline-variant rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-colors font-body-md text-body-md placeholder-text-muted/60" id="email" name="email" placeholder="jane@example.com" required="" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-text-main block" for="phone">Phone Number (Optional)</label>
+<input class="w-full bg-surface-warm border border-outline-variant rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-colors font-body-md text-body-md placeholder-text-muted/60" id="phone" name="phone" placeholder="07123 456789" type="tel"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-text-main block" for="enquiryType">Type of Enquiry</label>
+<div class="relative">
+<select class="w-full bg-surface-warm border border-outline-variant rounded-lg px-4 py-3 appearance-none focus:ring-2 focus:ring-primary focus:border-primary transition-colors font-body-md text-body-md text-text-main pr-10" id="enquiryType" name="enquiryType">
+<option disabled="" selected="" value="">Select an option...</option>
+<option value="general">General Support Information</option>
+<option value="referral">Make a Referral</option>
+<option value="services">Questions about Services</option>
+<option value="careers">Careers &amp; Volunteering</option>
+<option value="other">Other</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-text-muted pointer-events-none" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-text-main block" for="message">Message</label>
+<textarea class="w-full bg-surface-warm border border-outline-variant rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-colors font-body-md text-body-md placeholder-text-muted/60 resize-none" id="message" name="message" placeholder="How can we help you today?" required="" rows="5"></textarea>
+</div>
+<button class="w-full bg-primary-container text-on-primary rounded-[16px] px-[32px] py-[16px] font-button text-button hover:bg-primary transition-colors shadow-[0_10px_30px_rgba(27,107,74,0.08)] mt-stack-md flex items-center justify-center gap-2" type="submit">
+                        Send Message
+                        <span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</form>
+</div>
+</section>
+<!-- Map Section -->
+<section class="w-full h-96 bg-surface-container-high rounded-xl overflow-hidden border border-border-soft shadow-sm relative group">
+<!-- Simulated Map Image Placeholder with data-location -->
+<img alt="Map" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-300" data-alt="A stylized, modern, light-mode map illustration centered on London, UK. The map features a minimalist aesthetic with soft, warm neutral tones for landmasses and subtle blue-grey for the Thames river. Major roads are highlighted delicately. A distinct, soft green location marker pinpoints Covent Garden. The lighting is even and flat, avoiding heavy shadows, fitting seamlessly into a clean, humanist UI design system." data-location="London" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTC-ozI9_USWQPyckG2-qcqpSDHYyGJ1faNKTIMKDNJOQQmuQ9fGbI4svFQ9L9dquf3iKpoB8kgXc0ie0an5mgSD5VE5ddXHIW9rYA2_jSWmnm-ohHJuXNL4lSydTXyoxfCfYQ02W2J1WeKrWVrLYEM5vD4cyIdEwZ7JmEjnFHEA9j9u-VILmgYLZu--6Mdzz94a2snw761gH4tgcjJyQjvRZPKXv0mEfuY3uXSfun1CdDdMEWfyAYHKw66x4WOEo67dF37dCfoJU"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="bg-surface/90 backdrop-blur-sm p-stack-sm rounded-lg shadow-md border border-border-soft flex items-center gap-2 transform -translate-y-4">
+<span class="material-symbols-outlined text-primary" data-icon="location_on" data-weight="fill">location_on</span>
+<span class="font-label-md text-label-md text-text-main">Covent Garden, London</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-high dark:bg-surface-container-highest border-t border-border-soft dark:border-outline-variant flat no shadows w-full py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-stack-lg mt-auto">
+<div class="space-y-stack-md">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">
+                BIAW Support Services
+            </div>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant">
+                © 2024 BIAW Support Services. All rights reserved. Registered Office: 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ. Admin: admin@biawltd.co.uk | Phone: 020 3869 7178. BIAW is committed to regulatory compliance and compassionate care.
+            </p>
+</div>
+<div class="md:col-span-2 grid grid-cols-2 sm:grid-cols-3 gap-stack-md">
+<div class="flex flex-col space-y-stack-sm">
+<a class="font-label-md text-label-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:underline transition-all outline-none ring-2 ring-primary dark:ring-primary-fixed" href="index.html">Home</a>
+<a class="font-label-md text-label-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:underline transition-all outline-none ring-2 ring-primary dark:ring-primary-fixed" href="about.html">About Us</a>
+<a class="font-label-md text-label-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:underline transition-all outline-none ring-2 ring-primary dark:ring-primary-fixed" href="services.html">Services</a>
+</div>
+<div class="flex flex-col space-y-stack-sm">
+<a class="font-label-md text-label-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:underline transition-all outline-none ring-2 ring-primary dark:ring-primary-fixed" href="referral.html">Referral</a>
+<a class="font-label-md text-label-md text-primary dark:text-primary-fixed font-semibold hover:underline transition-all outline-none ring-2 ring-primary dark:ring-primary-fixed" href="contact.html">Contact</a>
+</div>
+<div class="flex flex-col space-y-stack-sm">
+<a class="font-label-md text-label-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:underline transition-all outline-none ring-2 ring-primary dark:ring-primary-fixed" href="#">Privacy Policy</a>
+<a class="font-label-md text-label-md text-text-muted dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:underline transition-all outline-none ring-2 ring-primary dark:ring-primary-fixed" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('button').forEach(function(btn) {
+      var t = btn.textContent.trim();
+      if (t.startsWith('Make a Referral')) {
+        btn.style.cursor = 'pointer';
+        btn.addEventListener('click', function() { window.location.href = 'referral.html'; });
+      } else if (t.startsWith('Learn About Our Services')) {
+        btn.style.cursor = 'pointer';
+        btn.addEventListener('click', function() { window.location.href = 'services.html'; });
+      } else if (t.startsWith('Request an Assessment')) {
+        btn.style.cursor = 'pointer';
+        btn.addEventListener('click', function() { window.location.href = 'referral.html'; });
+      }
+    });
+  });
+</script>
+</body></html>
